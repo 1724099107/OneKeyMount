@@ -115,7 +115,7 @@ chmod +x OneKeyMount.sh
 Or download the script directly:
 
 ```bash
-curl -fsSL -o OneKeyMount.sh https://raw.githubusercontent.com/1724099107/OneKeyMount/main/OneKeyMount.sh
+curl -fsSL -o OneKeyMount.sh [https://raw.githubusercontent.com/1724099107/OneKeyMount/main/OneKeyMount.sh](https://raw.kkgithub.com/1724099107/OneKeyMount/main/OneKeyMount.sh)
 chmod +x OneKeyMount.sh
 ```
 
